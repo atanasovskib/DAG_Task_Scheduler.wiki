@@ -1,0 +1,2 @@
+Welcome to the DAG_Task_Scheduler wiki!
+Read the [whitepaper uploaded in the repo](https://github.com/delix/DAG_Task_Scheduler/blob/master/JavalibraryforimplementationandschedulingoftasksinadependencyDAG.pdf)
